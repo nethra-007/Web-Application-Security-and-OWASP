@@ -1,0 +1,2 @@
+# No Python packages are required for the initial Docker-based lab.
+# Add pinned dependencies here only if you later build Python helper scripts.

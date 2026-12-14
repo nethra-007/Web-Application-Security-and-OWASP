@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Local evidence and sensitive captures
+evidence/private/
+*.har
+*.pcap
+*.pcapng
+*.session
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
